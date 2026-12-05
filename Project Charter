@@ -1,0 +1,178 @@
+#OpenSoteria
+
+Project Charter — Version 0.1
+
+An Open Initiative for a Safer Digital World
+
+Identity. Privacy. Trust. Accountability.
+
+Status: Initial working document
+Version: 0.1
+Date: December 2026
+Nature: Independent, non-commercial initiative
+
+---
+
+1. Purpose
+
+OpenSoteria is an independent initiative established to encourage international discussion about the future architecture and governance of global digital communications.
+
+The internet has developed into essential global infrastructure. Its original design principles enabled extraordinary openness, connectivity and innovation.
+
+However, the emergence of increasingly capable artificial intelligence, sophisticated digital impersonation, automated fraud and internationally distributed cybercrime raises fundamental questions about whether the original architectural assumptions remain adequate.
+
+OpenSoteria seeks to establish whether a new generation of digital communications infrastructure, or a fundamental evolution of the existing internet, is necessary.
+
+Our immediate objective is to define the problem and establish a set of fundamental requirements that can be examined by the international technical, academic, commercial and policy communities.
+
+2. Mission
+
+To initiate and support an informed international debate about how global digital communications can preserve openness, freedom and privacy while providing stronger identity assurance, trust, accountability and protection against criminal exploitation.
+
+3. Scope
+
+OpenSoteria will concentrate on the following areas:
+
+- Digital identity and authentication.
+- Privacy-preserving accountability.
+- Authorised traceability of criminal activity.
+- Protection against impersonation and identity theft.
+- AI-enabled threats and automated malicious activity.
+- Responsibilities associated with digital participation.
+- Governance and accountability of digital infrastructure.
+- International cooperation and enforcement.
+- Architectural requirements for future digital communications.
+- The feasibility of evolving or replacing fundamental elements of the existing internet architecture.
+
+4. Project Boundaries
+
+OpenSoteria is not intended to:
+
+- Design or build a replacement internet.
+- Develop commercial products or services.
+- Establish a proprietary technical standard.
+- Claim ownership of resulting international standards or solutions.
+- Promote unrestricted government or corporate surveillance.
+- Eliminate legitimate anonymity or freedom of expression.
+- Prescribe a predetermined technical architecture.
+
+The initiative will focus on defining problems, requirements, assumptions and questions requiring further investigation.
+
+Any resulting technical solutions should be developed through appropriate independent and international processes.
+
+5. Foundational Principles
+
+The following principles provide an initial framework for discussion.
+
+5.1 Identity
+
+Digital identities should be capable of reliable verification.
+
+5.2 Privacy
+
+Individuals should be able to participate in digital communications without unnecessarily exposing their real-world identities.
+
+5.3 Accountability
+
+Legitimate anonymity must not become an unrestricted mechanism for avoiding responsibility for serious criminal activity.
+
+5.4 Traceability
+
+Appropriate mechanisms should enable authorised investigation while protecting ordinary users from unauthorised identification.
+
+5.5 Responsibility
+
+Participation in a trusted digital environment carries responsibilities. Access to powerful capabilities should be accompanied by appropriate safeguards and obligations.
+
+5.6 Due Process
+
+Enforcement mechanisms must be proportionate, evidence-based, independently reviewable and protected against arbitrary abuse.
+
+5.7 Transparency
+
+The organisations and systems responsible for maintaining digital trust must themselves be accountable.
+
+5.8 International Cooperation
+
+Digital communications cross national boundaries. Effective protection requires international cooperation and compatible approaches to lawful investigation.
+
+These principles are provisional and open to challenge and revision.
+
+6. Intended Audience
+
+OpenSoteria seeks engagement from:
+
+- Internet architects and network engineers.
+- Cybersecurity and cryptography specialists.
+- Digital identity and privacy researchers.
+- Artificial intelligence researchers.
+- Universities and independent academic institutions.
+- Technology companies and infrastructure providers.
+- International standards organisations.
+- Governments and regulatory bodies.
+- International digital governance organisations.
+- Civil society and public-interest organisations.
+
+Particular emphasis will be placed on obtaining independent technical and academic scrutiny.
+
+7. Methodology
+
+The initiative will develop its work through a transparent, iterative process.
+
+The initial deliverables will be:
+
+1. Project Charter.
+2. Problem Specification.
+3. Requirements Specification.
+4. Assumptions and Open Questions.
+5. Supporting References and Research.
+
+All documents will be publicly available and version-controlled.
+
+Contributions, criticism and proposed amendments will be welcomed.
+
+The initiative will distinguish clearly between established facts, proposed principles, engineering requirements, assumptions and unresolved questions.
+
+No proposal will be considered immune from criticism.
+
+8. Independence and Ownership
+
+OpenSoteria is an independent, non-commercial initiative.
+
+Its purpose is to facilitate discussion and encourage the development of ideas that may benefit the wider international community.
+
+The initiative does not seek exclusive ownership of any resulting concepts, requirements or technical solutions.
+
+Contributions will be managed transparently, with appropriate acknowledgement and clear licensing arrangements.
+
+No individual organisation or commercial interest should have exclusive control over the direction or outcome of the initiative.
+
+9. Success Criteria
+
+OpenSoteria will consider its initial objectives achieved when:
+
+- A credible problem specification has been published.
+- A coherent and reviewable requirements specification has been developed.
+- The assumptions and unresolved questions have been clearly identified.
+- Independent technical and academic reviewers have examined the work.
+- Meaningful public discussion has developed.
+- Relevant international organisations and communities have engaged with the proposition.
+- Other parties have considered the questions important enough to investigate further.
+
+Success is not measured by whether the original contributors' ideas are ultimately adopted.
+
+Success is measured by whether the initiative helps stimulate informed and constructive international discussion.
+
+10. Guiding Statement
+
+«We are not claiming to have designed the next internet.
+
+We are asking whether the internet's original architectural assumptions remain adequate for the digital world we are entering.
+
+We seek to define the problems and requirements clearly enough that the people and organisations capable of influencing the future of global digital communications will examine them seriously.»
+
+OpenSoteria — An open initiative for a safer digital world.
+
+---
+
+This is an initial working charter. It is deliberately open to revision, criticism and development.
